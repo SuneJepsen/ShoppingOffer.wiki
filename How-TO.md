@@ -47,3 +47,7 @@ Link to Customer App: <https://marvelapp.com/37ed737/screen/49344745>
 
 **First time pulling from `development` branch --> This is needed for when you want to make your own branch**
 Make sure to restart android studio after pulling from `development` branch as it will create the missing .ideas/ folders. This is only necessary for when creating a new branch for your feature.
+
+**Gmail Account for testing**
+shoppingoffer001@gmail.com
+AdmurAnnniSujepVebal
